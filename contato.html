@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabor & Código — Reserva</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">
+      <span class="skull">💀</span>
+      <h1>SABOR & CÓDIGO</h1>
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav>
+      <ul id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cardapio.html">Cardápio</a></li>
+        <li><a href="contato.html" class="active">Reserva</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-hero">
+    <h2>RESERVA</h2>
+    <p>// Garante seu slot antes do git push</p>
+  </div>
+
+  <div class="contato-grid">
+
+    <form class="form-card" onsubmit="handleSubmit(event)">
+      <h3>RESERVAR ESTAÇÃO</h3>
+
+      <div class="form-group">
+        <label for="nome">Nome Completo *</label>
+        <input
+          type="text"
+          id="nome"
+          name="nome"
+          placeholder="Ex: Fulano da Silva"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="email">E-mail *</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="dev@saborecodigo.com"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="data">Data da Reserva</label>
+        <input
+          type="date"
+          id="data"
+          name="data"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="espaco">Espaço Desejado</label>
+        <select id="espaco" name="espaco">
+          <option value="" disabled selected>Selecione um espaço...</option>
+          <option value="mesa-individual">💻 Mesa Individual</option>
+          <option value="sala-reuniao">🏢 Sala de Reunião</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn-submit">
+        🚀 Confirmar Reserva
+      </button>
+    </form>
+
+    <div class="info-side">
+
+      <img
+        src="assets/modelotop.png"
+        alt="Mestre do Sabor & Código te esperando"
+        class="mascot-side-img"
+      />
+
+      <div class="meme-box">
+        "Você ainda não fez sua reserva?<br/>
+        Eu estou esperando...<br/>
+        <strong>...como o sistema em produção sem monitoramento.</strong>"
+        <br/><br/>— Toguro pai do Sabor & Código 💀 
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon">📍</div>
+        <div class="info-text">
+          <h4>Endereço</h4>
+          <p>Rua dos Devs, 404<br/>Canoas — RS, 92000-000</p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon">⏰</div>
+        <div class="info-text">
+          <h4>Horário de Funcionamento</h4>
+          <p>Segunda a Sexta: 07h – 22h<br/>Sábado: 09h – 18h<br/>Domingo: <em style="color:var(--cor-primaria)">prod não pode cair, estamos abertos</em></p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon">📞</div>
+        <div class="info-text">
+          <h4>Contato</h4>
+          <p>(51) 99999-1337<br/>contato@saborecodigo.com</p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="info-icon">📶</div>
+        <div class="info-text">
+          <h4>Wi-Fi</h4>
+          <p>Rede: SaborECodigo_5G<br/>Senha: <code style="color:var(--cor-secundaria);font-family:'Space Mono',monospace;">git_push_2024!</code></p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-brand">
+      <span class="skull">💀</span>
+      <h2>SABOR & CÓDIGO</h2>
+      <address class="footer-address">
+        Rua dos Devs, 404 — Canoas/RS<br />
+        CEP: 92000-000 &bull; (51) 99999-1337
+      </address>
+    </div>
+    <p class="footer-copy">
+      &copy; 2025 Sabor & Código<br />
+      Todos os bugs reservados.<br />
+      <span style="color:var(--cor-primaria)">// Universidade La Salle</span>
+    </p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('hamburger');
+    const menu = document.getElementById('nav-menu');
+    btn.addEventListener('click', () => menu.classList.toggle('open'));
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      const nome = document.getElementById('nome').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const espaco = document.getElementById('espaco').value;
+
+      if (!nome || !email) {
+        alert('⚠️ Por favor, preencha Nome e E-mail antes de confirmar!');
+        return;
+      }
+
+      const espacoLabel = espaco === 'mesa-individual'
+        ? 'Mesa Individual'
+        : espaco === 'sala-reuniao'
+          ? 'Sala de Reunião'
+          : 'Espaço não selecionado';
+
+      alert(
+        `✅ Reserva confirmada!\n\nNome: ${nome}\nE-mail: ${email}\nEspaço: ${espacoLabel}\n\nAté breve, dev! 💀`
+      );
+    }
+  </script>
+
+</body>
+</html>

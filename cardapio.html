@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabor & Código — Cardápio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">
+      <span class="skull">💀</span>
+      <h1>SABOR & CÓDIGO</h1>
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav>
+      <ul id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cardapio.html" class="active">Cardápio</a></li>
+        <li><a href="contato.html">Reserva</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-hero">
+    <h2>CARDÁPIO</h2>
+    <p>// Combustível para devs e mortais famintos</p>
+  </div>
+
+  <section class="cardapio-section">
+    <h2 class="section-title">🍕 Comidas</h2>
+    <div class="cards-grid">
+
+      <article class="product-card">
+        <div class="card-img-wrapper">
+          <img src="https://cdn.oceanserver.com.br/lojas/mordomia/uploads_produto/a7r2482-6101c162e1ae3.jpg" alt="Pizza do Deploy" />
+        </div>
+        <div class="card-body">
+          <h3>Pizza do Deploy</h3>
+          <p>Pizza quatro queijos extra bacon, servida toda sexta depois do merge na main. Porque sexta é dia de testar em produção.</p>
+        </div>
+        <div class="card-footer">
+          <span class="price">R$ 42,00</span>
+          <span class="card-tag">⭐ Top</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="card-img-wrapper">
+          <img src="https://www.seara.com.br/wp-content/uploads/2025/09/Metodo-infalivel-peito-de-frango-grelhado-e-suculento-scaled-1.jpg" alt="Wrap 404" />
+        </div>
+        <div class="card-body">
+          <h3>Wrap 404</h3>
+          <p>Frango grelhado, cream cheese e salada dentro de um wrap. Não encontramos o que estava na descrição original, mas ficou bom.</p>
+        </div>
+        <div class="card-footer">
+          <span class="price">R$ 28,00</span>
+          <span class="card-tag">Novo</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="card-img-wrapper">
+          <img src="https://www.seara.com.br/wp-content/uploads/2025/09/sanduiche-de-jamon.jpg" alt="Sanduíche Stack Overflow" />
+        </div>
+        <div class="card-body">
+          <h3>Sanduíche Stack Overflow</h3>
+          <p>Camadas e mais camadas de presunto, muçarela e pão artesanal. Copiado de uma receita sem entender direito, mas funcionou.</p>
+        </div>
+        <div class="card-footer">
+          <span class="price">R$ 22,00</span>
+          <span class="card-tag">Popular</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="card-img-wrapper">
+          <img src="https://temperonapanela.com.br/wp-content/uploads/28_05-blog.png" alt="Burger NullPointer" />
+        </div>
+        <div class="card-body">
+          <h3>Burger NullPointer</h3>
+          <p>Hamburguer 180g, cheddar derretido, picles e molho secreto. Tão bom que você vai querer chamar ele de exception.</p>
+        </div>
+        <div class="card-footer">
+          <span class="price">R$ 36,00</span>
+          <span class="card-tag">⭐ Top</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="card-img-wrapper">
+          <img src="https://www.receiteria.com.br/wp-content/uploads/receitas-de-salada-fit-1.jpg" alt="Salada Clean Code" />
+        </div>
+        <div class="card-body">
+          <h3>Salada Clean Code</h3>
+          <p>Folhas verdes, tomate cereja, nozes e molho de ervas. Para os devs que também refatoram a alimentação.</p>
+        </div>
+        <div class="card-footer">
+          <span class="price">R$ 19,00</span>
+          <span class="card-tag">Light</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="card-img-wrapper">
+          <img src="https://sabores-new.s3.amazonaws.com/public/2024/11/macarrao_com_brocolis_e_frango_a_moda_ajinomoto.jpg" alt="Macarrão Async/Await" />
+        </div>
+        <div class="card-body">
+          <h3>Macarrão Async/Await</h3>
+          <p>Espaguete ao sugo com frango. Promete chegar em 20 minutos, às vezes resolve antes, às vezes fica em pending.</p>
+        </div>
+        <div class="card-footer">
+          <span class="price">R$ 31,00</span>
+          <span class="card-tag">Novo</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="cardapio-section" style="padding-top:1rem;">
+    <h2 class="section-title">☕ Bebidas</h2>
+    <div class="cards-grid">
+
+      <article class="product-card">
+        <div class="card-img-wrapper">
+          <img src="https://down-br.img.susercontent.com/file/br-11134207-7qukw-lj4eb0mqf6nze9" alt="Sabor Energetico" />
+        </div>
+        <div class="card-body">
+          <h3>Sabor Energetico</h3>
+          <p>Mansão Maromba Whisky Combo / Sabor Energético.</p>
+        </div>
+        <div class="card-footer">
+          <span class="price">R$ 500,00</span>
+          <span class="card-tag">Essencial</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="card-img-wrapper">
+          <img src="https://down-br.img.susercontent.com/file/sg-11134201-7reni-m2gtd872rem4e8" alt="Suco Bug Free" />
+        </div>
+        <div class="card-body">
+          <h3>Suco Bug Free</h3>
+          <p>Mansão Maromba Whisky Combo / Sabor Energético de maça verde.</p>
+        </div>
+        <div class="card-footer">
+          <span class="price">R$ 12,00</span>
+          <span class="card-tag">Saudável</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="card-img-wrapper">
+          <img src="https://http2.mlstatic.com/D_NQ_NP_704015-MLB106292859586_022026-O.webp" alt="Bubble Tea Recursivo" />
+        </div>
+        <div class="card-body">
+          <h3>Bebida sabor do job</h3>
+          <p> Um beijo suave com sabor cereja </p>
+        </div>
+        <div class="card-footer">
+          <span class="price">R$ 18,00</span>
+          <span class="card-tag">Popular</span>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="card-img-wrapper">
+          <img src="https://http2.mlstatic.com/D_NQ_NP_622126-MLB105989115264_022026-O.webp" alt="Energético Runtime" />
+        </div>
+        <div class="card-body">
+          <h3>Energético tigrinho</h3>
+          <p>Energético sabor tigrinho tropical. Para quando o café já não resolve e o deadline é daqui a 2 horas.</p>
+        </div>
+        <div class="card-footer">
+          <span class="price">R$ 10,00</span>
+          <span class="card-tag">⚡ Urgente</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-brand">
+      <span class="skull">💀</span>
+      <h2>SABOR & CÓDIGO</h2>
+      <address class="footer-address">
+        Rua dos Devs, 404 — Canoas/RS<br />
+        CEP: 92000-000 &bull; (51) 99999-1337
+      </address>
+    </div>
+    <p class="footer-copy">
+      &copy; 2025 Sabor & Código<br />
+      Todos os bugs reservados.<br />
+      <span style="color:var(--cor-primaria)">// Universidade La Salle</span>
+    </p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('hamburger');
+    const menu = document.getElementById('nav-menu');
+    btn.addEventListener('click', () => menu.classList.toggle('open'));
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabor & Código — Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">
+      <span class="skull">💀</span>
+      <h1>SABOR & CÓDIGO</h1>
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav>
+      <ul id="nav-menu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="cardapio.html">Cardápio</a></li>
+        <li><a href="contato.html">Reserva</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+
+    <div class="hero-content">
+      <span class="hero-tag">☠ Coworking + Gastronomia</span>
+      <h2>
+        ONDE O CÓDIGO
+        <span class="highlight">TEM SABOR.</span>
+      </h2>
+      <p>
+        Um espaço feito pra quem digita com raiva, consome café no lugar de água 
+        e ainda assim entrega o projeto antes do prazo. Aqui a comida é boa, 
+        o Wi-Fi é bom e o <strong>commit history</strong> é limpo.
+      </p>
+      <a href="cardapio.html" class="btn-primary">
+        🍕 Ver Cardápio
+        <span>→</span>
+      </a>
+    </div>
+
+    <div class="hero-image">
+      <div class="mascot-container">
+        <img
+          src="assets/modelotop.png"
+          alt="O mestre do Sabor & Código"
+          class="mascot-img"
+        />
+        <span class="mascot-badge">👨‍💻 Full Stack + Churrasqueiro</span>
+        <div class="meme-caption">
+          &lt;/commit&gt; "feat: add salt to the API"
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="stats-section">
+    <div class="stat-card">
+      <div class="stat-icon">☕</div>
+      <div class="stat-number">247</div>
+      <div class="stat-label">Cafés servidos por semana</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">💻</div>
+      <div class="stat-number">40+</div>
+      <div class="stat-label">Estações de trabalho</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">🐛</div>
+      <div class="stat-number">∞</div>
+      <div class="stat-label">Bugs corrigidos com pizza</div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-brand">
+      <span class="skull">💀</span>
+      <h2>SABOR & CÓDIGO</h2>
+      <p class="criador"> @kira-07 👽</p>
+      <address class="footer-address">
+        Rua dos Devs, 404 — Canoas/RS<br />
+        CEP: 92000-000 &bull; (51) 99999-1337
+      </address>
+    </div>
+    <p class="footer-copy">
+      &copy; 2025 Sabor & Código<br />
+      Todos os bugs reservados.<br />
+      <span style="color:var(--cor-primaria)">// Universidade La Salle</span>
+    </p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('hamburger');
+    const menu = document.getElementById('nav-menu');
+    btn.addEventListener('click', () => menu.classList.toggle('open'));
+  </script>
+
+</body>
+</html>
